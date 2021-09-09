@@ -6,7 +6,7 @@ La aplicación permite a los usuarios registrarse en la aplicación y  seleccion
 
 REQUISITOS: 
 
-No. |Descripción | 
+|No. |Descripción | 
 |-------------------------|--------------------------------|
 1 Debe permitir los ingresos los datos básicos de la mascotas (Raza, Tamaño, edad, sexo, personalidad).
 2 Buscar mascotas disponibles para adoptar.
