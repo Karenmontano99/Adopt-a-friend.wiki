@@ -5,7 +5,7 @@
 | RQ03 |El sistema debe contar con un módulo donde el usuario administrador pueda agregar, editar y eliminar nuevos perros o gatos (Raza, Tamaño, edad, sexo, personalidad)| Daniel Eraso | Karen Montaño|
 | RQ04 |Se requiere que el sistema cuente con un módulo donde el administrador pueda agregar eventos como nuevas campañas de adopción, este usuario administrador podrá eliminar y modificar siempre estas comunicaciones cuando lo desee.| Daniel Eraso | Karen Montaño|
 | RQ05 |Se requiere un módulo en el cual el administrador ingrese la información de la mascota y los requisitos necesarios a la hora de adoptar una mascota.| Daniel Eraso | Karen Montaño|
-| RQ06 |Es necesario que el usuario pueda ver los perros y gatos que están siendo disponibles para adopción.| Daniel Eraso | Karen Montaño|
+| RQ06 |Es necesario que el usuario pueda ver los perros y gatos que están siendo disponibles para adopción (Requisitos de adopción : Ser mayor de edad, Comprobante de domicilio, Contrato de adopción) Daniel Eraso | Karen Montaño|
 | RQ07 |Se pretenden que el sistema cuente con una sección de eventos donde los usuarios se puedan enterar sobre de los últimos acontecimientos de adopciones.| Daniel Eraso | Karen Montaño|
 | RQ08 |El usuario podrá encontrar en el sistema información en los que respecta a la adopción, al igual que los requisitos necesarios a la hora de adoptar una nueva mascota| Daniel Eraso | Karen Montaño|
 
