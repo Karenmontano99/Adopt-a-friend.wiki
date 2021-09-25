@@ -9,8 +9,8 @@ REQUISITOS:
 
 |No. |Descripción | 
 |-------------------------|--------------------------------|
-1 | Debe permitir los ingresos los datos básicos de la mascotas (Raza, Tamaño, edad, sexo, personalidad).Usuario Administrador 
-2 | Buscar mascotas disponibles para adoptar. Usuario final y usuario administrador.
+1 | Debe permitir los ingresos los datos básicos de la mascotas (Raza, Tamaño, edad, sexo, personalidad).
+2 | Buscar mascotas disponibles para adoptar. 
 3 | El sistema permitirá crear, modificar y eliminar mascotas en adopción esto únicamente para el Usuario Administrador 
 4 | Ingresar datos de la persona con la cual va a solicitar la adopción (Nombre, Teléfono, dirección, Correo Electrónico) Esta opción para el usuario final.
 5 | Formulario el cual contiene las preguntas para saber si es apto para la adopción de la mascota. Opción para usuario final.  
