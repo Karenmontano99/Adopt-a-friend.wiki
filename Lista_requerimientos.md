@@ -1,6 +1,6 @@
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 |Se requiere un formulario en el cual el usuario que va a solicitar la adopción pueda registrar sus datos para crear una cuenta y poder ingresar al sistema (Nombre Completo, Dirección, Número de contacto, Localidad, Correo Electrónico).| Daniel Eraso | Karen Montaño|
+| RQ01 |La Aplicación solicitara la diligencia de un formulario con el cual se va a solicitar la adopción esto permite  registrarse para la solicitud de la adopción (Nombre Completo, Dirección, Número de contacto, Localidad, Correo Electrónico).| Daniel Eraso | Karen Montaño|
 | RQ02 |Se debe crear un módulo donde el usuario pueda informar que ha olvidado su contraseña.| Daniel Eraso | Karen Montaño|
 | RQ03 |El sistema debe contar con un módulo donde el usuario administrador pueda agregar, editar y eliminar nuevos perros o gatos (Raza, Tamaño, edad, sexo, personalidad)| Daniel Eraso | Karen Montaño|
 | RQ04 |Se requiere que el sistema cuente con un módulo donde el administrador pueda agregar eventos como nuevas campañas de adopción, este usuario administrador podrá eliminar y modificar siempre estas comunicaciones cuando lo desee.| Daniel Eraso | Karen Montaño|
