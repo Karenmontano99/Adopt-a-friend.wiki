@@ -8,10 +8,8 @@
 | RQ06 |Es necesario que el usuario pueda ver los perros y gatos que están siendo disponibles para adopción  Daniel Eraso | Karen Montaño|
 | RQ07 |Se pretenden que el sistema cuente con una sección de eventos donde los usuarios se puedan enterar sobre de los últimos acontecimientos de adopciones.| Daniel Eraso | Karen Montaño|
 | RQ08 |El usuario podrá encontrar en el sistema información en los que respecta a la adopción, al igual que los requisitos necesarios a la hora de adoptar una nueva mascota| Daniel Eraso | Karen Montaño|
-Requisitos de adopción : 
-Ser mayor de edad: 
-Comprobante de domicilio : Documento que demuestre que la persona es propietaria del domicilio donde vivirá la mascota o, en caso de alquiler, que el arrendatario permite residir con animales
-Contrato de adopción Debes firmar un acta que te compromete a:
-Que la familia tenga capacidad para alimentarlos, mantenerlos limpios y proporcionarles atención veterinaria.
-Familias responsables que los quieran como a un miembro más y los protejan y cuiden.
+Requisitos de adopción 
+Ser mayor de edad| 
+Comprobante de domicilio | Documento que demuestre que la persona es propietaria del domicilio donde vivirá la mascota o, en caso de alquiler, que el arrendatario permite residir con animales
+Contrato de adopción Debes firmar un acta que te compromete a | Que la familia tenga capacidad para alimentarlos, mantenerlos limpios y proporcionarles atención veterinaria. |
 
