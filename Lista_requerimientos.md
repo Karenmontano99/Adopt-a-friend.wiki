@@ -1,3 +1,6 @@
+Requerimientos Oficiales ([Requerimientos .pdf](https://github.com/Karenmontano99/Adopt-a-friend/files/7247762/Requerimientos.pdf)
+)
+
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 |La aplicación debe permitir a los usuarios registrados visualizar la información los centros de adopción que se encuentran almacenados en la aplicación| Daniel Eraso | Karen Montaño|
