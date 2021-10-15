@@ -1,12 +1,11 @@
-Registrarse
-Caso CU#001
-|CU #001 |Registrarse | 
-|-------------------------|--------------------------------|
-Versión| 1.0
-Actores | Usuario No Registrado 
-Dependencias | No Aplica 
- Precondición | Acceder a la aplicación 
-Descripción | Ventana de registro de nuevos usuarios, guardando y registrando su información básica y correo electrónico como usuario
-Pos condiciones| Regresa a la pantalla que lo invocó
+|Número Caso |Titulo | Prioridad |
+|-------------------------|--------------------------------|--------------------------------|
+CU01| Registrarse |Alta|
+CU02| Validación Información Adoptante |Media|
+CU03| Registrar una Mascota |Alta|
+CU04| Validación de la información de la mascota |Alta|
+CU05| Presentación - Inicio |Baja|
+CU06| Inicio de Sesión |Media|
 
-Mockup | 
+
+
