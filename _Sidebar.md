@@ -2,7 +2,8 @@
 #### Análisis
 * [Requisitos](Requisitos)
 * [Requerimientos](Requerimientos)
-#### [CasosDeUso](Casos_De_Uso)
+#### Casos de uso 
+* [CasosDeUso](Casos_De_Uso)
 
 #### Diagrama
 *  [Diagrama ](Diagrama)
