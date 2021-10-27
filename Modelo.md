@@ -1,1 +1,1 @@
-![MODELO ](https://user-images.githubusercontent.com/90292791/138981843-537b0997-89ec-4146-8557-678ff074f5a8.png)
+![MODELO CONCEPTUAL](https://user-images.githubusercontent.com/90292791/138982419-208578ad-fee4-44be-bf2d-74bfd7554590.png)
