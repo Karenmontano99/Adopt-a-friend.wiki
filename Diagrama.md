@@ -1,1 +1,1 @@
-![Diagrama2 0  png](https://user-images.githubusercontent.com/90292791/138978650-de445015-ce21-4954-8b6c-7d427c5fbadd.png)
+![Diagrama2 0  png](https://user-images.githubusercontent.com/90292791/138979055-b45ee5ff-5e53-4491-a4d3-a5ce7f90a878.png)
