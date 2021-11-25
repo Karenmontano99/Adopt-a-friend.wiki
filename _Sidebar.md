@@ -4,7 +4,7 @@
 * [CasosDeUso](Casos_De_Uso)
 
 #### Diagrama
-*  [Diagrama de clases](Diagrama de clases)
+*  [Diagrama](Diagrama)
 
 #### Diseño
 * [Modelo Conceptual](Modelo Conceptual)
