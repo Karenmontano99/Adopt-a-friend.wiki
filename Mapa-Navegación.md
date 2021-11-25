@@ -1,0 +1,1 @@
+![wepik-20211025-135422](https://user-images.githubusercontent.com/90292791/143490434-5b44d010-18f3-4bab-b9be-db7741351ede.jpg)
