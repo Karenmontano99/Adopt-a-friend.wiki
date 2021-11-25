@@ -4,11 +4,12 @@
 * [CasosDeUso](Casos_De_Uso)
 
 #### Diagrama
-*  [Diagrama](Diagrama)
+
 
 #### Diseño
 * [Modelo Conceptual](Modelo Conceptual)
-* [Plan De Pruebas](Plan De Pruebas)
+* [Diagrama](Diagrama)
+* [Plan Pruebas](Plan_Pruebas)
 * [Mapa De Navegación](Mapa De Navegación)
 
 #### Construcción
