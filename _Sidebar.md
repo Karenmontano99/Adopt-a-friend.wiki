@@ -7,7 +7,7 @@
 
 
 #### Diseño
-* [Modelo Conceptual](Modelo Conceptual)
+* [Modelo Conceptual](Modelo_Conceptual)
 * [Diagrama](Diagrama)
 * [Plan Pruebas](Plan_Pruebas)
 * [Mapa De Navegación](Mapa De Navegación)
