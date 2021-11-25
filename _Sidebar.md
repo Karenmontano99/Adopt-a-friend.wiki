@@ -6,7 +6,20 @@
 * [CasosDeUso](Casos_De_Uso)
 
 #### Diagrama
-*  [Diagrama ](Diagrama)
+*  [Diagrama de clases](Diagrama de clases)
 
-#### Modelo Concepto
-* [Modelo](Modelo)
+#### Diseño
+* [Modelo Conceptual](Modelo Conceptual)
+* [Plan De Pruebas](Plan De Pruebas)
+* [Mapa De Navegación](Mapa De Navegación)
+
+#### Construcción
+* [URL Entrega] (URL Entrega)
+* [Resulta de ejecución de pruebas](Resulta de ejecución de pruebas)
+* [URL Ajustes Pruebas] (URL Ajustes Pruebas)
+#### Implementación
+* [URL Producción] (URL Producción(
+* [Acta Entrega](Acta Entrega)
+
+
+
