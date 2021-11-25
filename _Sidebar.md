@@ -10,7 +10,7 @@
 * [Modelo Conceptual](Modelo_Conceptual)
 * [Diagrama](Diagrama)
 * [Plan Pruebas](Plan_Pruebas)
-* [Mapa De Navegación](Mapa De Navegación)
+* [Mapa Navegación](Mapa_Navegación)
 
 #### Construcción
 * [URL Entrega] (URL Entrega)
